@@ -1,4 +1,4 @@
-# C# Windows Forms Labs
+# C# Windows Forms Practice
 
 Ten independent Windows Forms exercises by Maa'n Harahsheh cover drawing, geometry, structured records and text analysis. They use C#, Windows Forms and the .NET targets declared in each project.
 
